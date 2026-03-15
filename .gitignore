@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+env/
+.venv/
+
+# ROS 2
+log/
+install/
+build/
+
+# YOLO model (large binary)
+*.pt
+*.onnx
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Debug files
+debug_whisper.wav
+*.wav
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets / environment
+.env
+*.mp4
