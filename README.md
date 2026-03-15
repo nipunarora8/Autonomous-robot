@@ -8,7 +8,7 @@ A fully autonomous voice-controlled robot powered by AI. Say a command, and the 
 
 ## ✨ Features
 
-- 🎙️ **Wake Word Detection** — Say *"Hey Robo, track the cat"* to activate (no button press needed).
+- 🎙️ **Wake Word Detection** — Say *"Hey Bro, track the cat"* to activate (no button press needed).
 - 🛑 **Global Stop Command** — Say *"Stop"* at any time to immediately halt the robot.
 - 👁️ **Real-time Object Tracking** — Powered by YOLOv8n running on a Mac with Apple Silicon (MPS).
 - 🏎️ **Proportional Pursuit Controller** — The robot steers and drives simultaneously, following curved paths to chase moving targets.
@@ -183,10 +183,5 @@ python mac_agent/robot_agent.py
 
 The robot tracking and chasing a cat around the room:
 
-https://github.com/user-attachments/assets/cat_chaser_2.mp4
+[https://github.com/user-attachments/assets/cat_chaser_2.mp4](https://github.com/user-attachments/assets/d716142e-909b-4d7b-ba2c-82394bf964bb)
 
----
-
-## 📄 License
-
-MIT License — see `LICENSE` for details.
