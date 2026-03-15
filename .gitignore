@@ -36,3 +36,4 @@ debug_whisper.wav
 # Secrets / environment
 .env
 *.mp4
+!assets/cat_chaser_2.mp4
